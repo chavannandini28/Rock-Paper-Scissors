@@ -105,4 +105,4 @@ Inspired by the classic Rock Paper Scissors game and developed as a mini project
 
 ## 👨‍💻 Author
 
-Your Name Nandini Chavan
+Nandini Chavan
